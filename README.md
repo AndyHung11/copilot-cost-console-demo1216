@@ -10,6 +10,8 @@ The 50%/30%/20% intensity distribution, individual variation, onboarding, inacti
 
 Light/dark appearance can be switched in the header and is saved locally. The Copilot image and favicon are served locally from an [official Microsoft image](https://res.cdn.office.net/officehub/images/content/images/unauth-copilotcom/copilot-mobile-logo-static-286643fc8c.png). This is an independent demonstration, not an official Microsoft product.
 
+The executive home starts with the selected-period trend and comparison. Quick periods, time granularity and standard comparisons apply immediately; manual dates and custom comparison dates show a pending notice until applied. Fixed MTD/QTD/YTD benchmarks depend on the end date, not the selected start date. Balance, policy and watchlist displays remain explicitly latest snapshots rather than fabricated historical results.
+
 This repository contains compiled static website assets, not a backend, tenant data, credentials, or the development project's environment files.
 
 Real mode requires your own public Entra application identifiers, the exact site's HTTPS URL registered as a SPA redirect URI, and the relevant delegated permissions and directory roles. Deployment does not register redirect URIs or grant tenant consent. Do not enter passwords, client secrets, or tokens in the console.
